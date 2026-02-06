@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Myanmar Unit Converter</title>
+    <meta name="description" content="ミャンマーの単位を日本の単位に変換するアプリ">
+    <link rel="stylesheet" href="src/index.css">
+    <link rel="manifest" href="public/manifest.json">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="apple-touch-icon" href="public/icon-192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>MM Converter</h1>
+            <p>Myanmar Unit to Metric</p>
+        </header>
+        
+        <main>
+            <div class="card glass">
+                <div class="category-selector" id="categorySelector">
+                    <button class="active" data-category="mass">重さ (Mass)</button>
+                    <button data-category="length">長さ (Length)</button>
+                    <button data-category="volume">容積 (Volume)</button>
+                </div>
+                
+                <div class="converter-box">
+                    <div class="input-group">
+                        <label for="mmInput">Myanmar Unit</label>
+                        <div class="input-wrapper">
+                            <input type="number" id="mmInput" placeholder="0" inputmode="decimal">
+                            <select id="mmUnitSelect"></select>
+                        </div>
+                    </div>
+                    
+                    <div class="swap-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 10l5 5 5-5M7 14l5-5 5 5"/></svg>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="metricOutput">Metric Unit</label>
+                        <div class="input-wrapper">
+                            <input type="number" id="metricOutput" placeholder="0" readonly>
+                            <select id="metricUnitSelect"></select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-card glass">
+                <h3>Unit Details</h3>
+                <div id="unitInfo"></div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 Myanmar Unit Converter</p>
+        </footer>
+    </div>
+    <script type="module" src="src/app.js"></script>
+</body>
+</html>
